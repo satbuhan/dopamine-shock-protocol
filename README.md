@@ -1,5 +1,7 @@
 # Rational Use of Dopamine in Shock & Acute Haemodynamic Instability — Interactive Decision Algorithm
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25683563.svg)](https://doi.org/10.5281/zenodo.25683563)
+
 An interactive, referenced walkthrough of when dopamine is — and is not —
 the right vasoactive agent: across adult septic/vasodilatory shock,
 cardiogenic shock, symptomatic bradycardia, and children/neonates, with a
